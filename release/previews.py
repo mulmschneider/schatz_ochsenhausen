@@ -12,7 +12,7 @@ def output(*args):
 
 def preview(number, sha, directory):
     # Fetch objects only. Never check out or execute PR code in the runner.
-    subprocess.run(["git", "fetch", "--no-tags", "--depth=1", "origin", sha], check=True)
+    subprocess.run(["git", "fetch", "--no-tags", "origin", sha], check=True)
     tree = output("git", "ls-tree", "-rz", sha, "--", "spiel/")
     for entry in tree.split(b"\0"):
         if not entry:
@@ -36,12 +36,12 @@ def preview(number, sha, directory):
 
 def build():
     repo = os.environ["GITHUB_REPOSITORY"]
-    pages = json.loads(output("gh", "api", "--paginate", "--slurp",
-                              f"repos/{repo}/pulls?state=open&base=main&per_page=100"))
+    pages = output("gh", "api", "--paginate", "--jq", "@json",
+                              f"repos/{repo}/pulls?state=open&base=main&per_page=100").splitlines()
     site = Path("site")
     shutil.copytree("spiel", site, symlinks=True)
     for page in pages:
-        for pr in page:
+        for pr in json.loads(page):
             head = pr["head"]
             if (head["repo"] or {}).get("full_name") != repo:
                 continue
