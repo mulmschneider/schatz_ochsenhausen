@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Der vergessene Schatz von Ochsenhausen</title>
+<link rel="stylesheet" href="stil.css">
+<main>
+ <section id="bild">
+  <img id="szene" src="hof.webp" alt="Herbst im Klosterhof">
+  <div id="effekt" aria-hidden="true"></div>
+  <div id="ziele"></div>
+  <header>
+   <button id="menu" aria-label="Menü"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+   <button id="auge" hidden aria-label="Aktive Stellen anzeigen" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.5"/></svg></button>
+  </header>
+  <div id="titel">
+   <div class="ornament">✦</div>
+   <h1>Der vergessene<br><em>Schatz</em></h1>
+   <strong>von Ochsenhausen</strong>
+  </div>
+ </section>
+ <section id="text" aria-live="polite"></section>
+</main>
+<dialog aria-labelledby="name"><button id="zu" aria-label="Schließen">×</button><h2 id="name"></h2><div id="inhalt"></div></dialog>
+<script src="spiel.js"></script>
+</html>

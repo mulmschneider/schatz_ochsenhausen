@@ -1,0 +1,44 @@
+name: Spiel auf GitHub Pages veröffentlichen
+on:
+  push:
+    branches: [main]
+    paths: ['spiel/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Spieldateien prüfen
+        run: |
+          for file in index.html stil.css spiel.js hof.webp stube.webp; do
+            test -s "spiel/$file"
+          done
+          node --check spiel/spiel.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: spiel
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
