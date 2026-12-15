@@ -42,8 +42,8 @@ h2{font-size:1.28em;margin:8px 0 22px}
 @keyframes steigen{0%{opacity:0}40%{opacity:.7}100%{opacity:0;transform:translate(8px,-40px)}}
 @media(prefers-reduced-motion:reduce){#effekt{display:none}}
 #text:focus{outline:none} #text:not(.start){margin-top:-35cqw} #text.start{margin-top:-28cqw} main{padding-bottom:10px}
-main{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0}
-#bild{width:var(--width,100%);flex:none}
+main{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding:0}
+#bild{width:var(--width,100%);flex:none;margin-bottom:auto}
 #text:not(.start){width:94%;margin:calc(-.36 * var(--width,100%)) 0 6px}
 #text.start{width:94%;margin-bottom:0}
 #text:not(.start) button.primary{margin-top:0}
