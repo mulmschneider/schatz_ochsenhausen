@@ -6,5 +6,6 @@ Ein alter Handwerker erzählt von einem Maurer, der mit verbundenen Augen durch 
 
 - [Spielkonzept und Gestaltungsregeln](docs/konzept.md)
 - [Storyboard mit Dialogen, Lösungen und Zeitplan](docs/storyboard.md) · enthält Spoiler
+- [Technisches Konzept und Prüfplan für den Prototyp](docs/technik.md)
 - [Historische Hintergrundrecherche mit Quellenverzeichnis](docs/kloster_ochsenhausen_recherche.md)
 - [Stilvergleich im Gewölbe](docs/stilvergleich.png) · gewählt ist die rechte Ansicht
