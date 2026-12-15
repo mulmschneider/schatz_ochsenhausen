@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
       - name: Spieldateien prüfen
         run: |
-          for file in index.html stil.css spiel.js abenteuer.js hof.webp stube.webp hofgang.webp museum.webp tuer.webp gang.webp gabel.webp keller.webp wand.webp truhe.webp fund.webp ende.webp; do
+          for file in index.html stil.css spiel.js abenteuer.js hof.webp stube.webp hofgang.webp museum.webp tuer.webp gang.webp zeichen.webp gabel.webp keller.webp wand.webp truhe.webp fund.webp ende.webp; do
             test -s "spiel/$file"
           done
           node --check spiel/spiel.js

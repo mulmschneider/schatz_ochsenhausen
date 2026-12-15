@@ -103,12 +103,13 @@ const plan=`<svg class="plan" viewBox="0 0 300 146" role="img" aria-label="Skizz
     <g stroke="none" fill="#62472f" font-style="italic" text-anchor="middle"><text x="48" y="133">Fass</text><text x="150" y="133">Rad</text><text x="252" y="133">Ähre</text></g></svg>`;
 function notes(){
   show('Die Kellerskizze');
-  content.innerHTML=plan;
+  content.innerHTML=plan+seal;
+  add(content,'p','„Des hab ich mir damals von einer Tür abgemalt. Ein Kirchle und davor so ein kleiner Ochs.“');
   if(scenes[step]||['skizze','fugen','gabe','heft','aufbruch','platz'].includes(step)) add(content,'p','Der Maurer hörte ununterbrochen fließendes Wasser. War es der Krummbach?');
   if(step==='skizze') button(content,'Weiter',()=>go('fugen'),true);
   else if(scenes[step]||step==='aufbruch'){
     if(seen.has('spur')) add(content,'p','Die drei Reliquien sind erhalten. Die Geschichte vom Maurer bleibt offen.');
-    if(seen.has('gang')) add(content,'p','Mein Weg · Keller am Rad → unter der Straße → Weggabelung'+(seen.has('keller')?' · links zum Vorratskeller':'')+(seen.has('wand')?' · rechts zum Gewölbe':''));
+    if(seen.has('gang')) add(content,'p','Mein Weg · Keller am Rad → Gewölbegang'+(seen.has('gabel')?' → Weggabelung':'')+(seen.has('keller')?' · links zum leeren Saal':'')+(seen.has('wand')?' · rechts zum Gewölbe':''));
 
     add(content,'p','Wo ein Durchgang zugemauert wurde, können die Fugen versetzt sein.');
     button(content,'Altes Foto',photo);
@@ -222,6 +223,7 @@ function render(){
       choice('Zum Kloster  ›','platz',true);
   }
 }
+document.querySelector('.ornament').innerHTML=seal;
 size();
 render();
 

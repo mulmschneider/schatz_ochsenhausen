@@ -59,13 +59,12 @@ header{gap:7px;justify-content:flex-end}
 .karte{position:absolute;top:23%;left:2%;width:96%;height:43%;background:#fff3d4;box-shadow:0 6px 20px #23190999;display:grid;grid-template-rows:17% 69% 14%;place-items:center;text-align:center;border:4px double #a77a4e}
 .karte svg{height:100%;margin:0}
 .karte small{font-size:clamp(12px,3.8cqw,20px)}
-.detail{display:block;width:100%;aspect-ratio:.68;object-fit:cover;margin-bottom:12px}
 #effekt.wand,#effekt.gang,#effekt.truhe,#effekt.museum,#effekt.keller{position:absolute;inset:0;pointer-events:none}
 .wand{background:radial-gradient(circle at var(--licht) 48%,transparent 14%,#27160894 76%)}
 .gang,.truhe{background:radial-gradient(ellipse at 55% 52%,transparent 12%,#20150b99 83%)}
 .museum{background:linear-gradient(115deg,transparent 28%,#fff5cd40 46%,transparent 55%);animation:glanz 7s alternate infinite}
 @keyframes glanz{to{translate:25%}}
-.keller:before{content:'';position:absolute;left:45%;top:55%;width:10%;height:1%;border:1px solid #fffbd9;border-radius:50%;animation:welle 2.4s infinite}
+.keller:before{content:'';position:absolute;left:40%;top:78%;width:10%;height:1%;border:1px solid #fffbd9;border-radius:50%;animation:welle 2.4s infinite}
 @keyframes welle{to{transform:scale(4);opacity:0}}
 dialog a{color:var(--wald);font-weight:bold}
 @media(prefers-reduced-motion:reduce){
@@ -75,3 +74,18 @@ dialog a{color:var(--wald);font-weight:bold}
 .suchhilfe{display:block;text-align:center;color:var(--wald);font-size:.84em;line-height:1.25}
 .suchhilfe+.aktionen:not(:empty){margin-top:10px}
 #ziele.an button{background:#ffedbb33;outline:2px solid #fff4d6;box-shadow:0 0 0 4px #244435}
+.ausschnitt{position:relative;overflow:hidden;aspect-ratio:1;margin-bottom:12px}
+.detail{position:absolute;max-width:none}
+.siegel{width:88px;display:block;margin:auto;stroke-width:3;color:#69421f}
+.ornament .siegel{width:13cqw;margin:0}
+.tueren,.stempel{position:absolute;pointer-events:none}
+.tueren{display:flex;top:44%;left:-1%;width:102%}
+.tueren .siegel,.stempel .siegel{background:radial-gradient(#ffe4a8,#c89757);border-radius:50%;box-shadow:0 3px 6px #241604aa}
+.tueren .siegel{width:20%;color:#482509}
+.stempel{left:36%;width:28%;top:32%;transform:rotate(-9deg)}
+.stempel .siegel{width:100%;background:#fff0ca}
+@media(max-height:650px){
+  #inhalt .plan{max-height:92px;margin:0 auto 6px}
+  #inhalt .siegel{width:60px}
+  #inhalt:has(.plan){font-size:calc(1rem * var(--schrift))}
+}

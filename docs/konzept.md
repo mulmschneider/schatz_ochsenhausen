@@ -10,7 +10,7 @@ Eine statische Webseite ohne Backend, im Hochformat aus der Egoperspektive. Der 
 
 ## Die Geschichte des Handwerkers
 
-Der über 80-jährige Verwandte kam für einzelne Handwerksaufträge ins Kloster und in seiner Jugend Gänge erkundet. Er erzählt gern, springt zwischen Erinnerungen und spricht leicht oberschwäbisch. Seine praktische Erfahrung hilft beim letzten Rätsel. Der Humor liegt in seinen Abschweifungen. Wesentliche Hinweise werden im Notizbuch auf Hochdeutsch lesbar.
+Der über 80-jährige Verwandte kam für einzelne Handwerksaufträge ins Kloster und erkundete in seiner Jugend die Gänge. Er erzählt gern, springt zwischen Erinnerungen und spricht leicht oberschwäbisch. Seine praktische Erfahrung hilft beim letzten Rätsel. Der Humor liegt in seinen Abschweifungen. Wesentliche Hinweise werden im Notizbuch auf Hochdeutsch lesbar.
 
 Figur und Wohnstube frei gestalten. Keine Namen, genaue Tätigkeit, Adresse, identifizierenden Fotos oder biografischen Einzelheiten. Seine Erkundungen kennt er aus eigener Erfahrung, die Geschichte des Maurers vom Hörensagen. Der Krummbach ist seine Vermutung.
 
@@ -27,7 +27,9 @@ Die Q-Nummern beziehen sich auf das Quellenverzeichnis der unveränderten Recher
 | Ortsüberlieferung | Erzählungen von Gängen zwischen Gebäuden. Keine heutigen Zugänge, maßstäblichen Pläne oder genauen Wege zeigen. |
 | Spielfiktion | Im Krieg wird der Zugang zu einer separaten Kammer zugemauert. Das Wissen geht in den Kriegswirren und bei späteren Umbauten verloren. Skizze, Gangnetz, Truhe, Bergung und Ausstellung sind erfunden. |
 
-Die 1763 beschriebene Transporttruhe (Q17) inspiriert die Fächer der Spieltruhe. Die damals gezeigten Gegenstände können nicht seit dem Dreißigjährigen Krieg ununterbrochen verschollen sein. Die genaue Auswahl der erfundenen Fundstücke ist offen.
+Der Schulbericht auf Schwäbische.de vom 6. Juni 2019 und das Foto von Jana Gropper inspirieren Gang, Hall und Pferdemotiv. Erzählungen bei der Führung sind keine Belege für einen Fluchtweg. Die Türzeichen sind frei gestaltet. Kirche und Ochse greifen ein [Bibliothekszeichen der HAB Wolfenbüttel](https://diglib.hab.de/?grafik=exlib-berlepsch-18-2-00621) auf.
+
+Von der Spieltruhe bleiben Holzreste und rostige Beschläge. Kelch, Kreuz, Kästchen und Münzen sind erfunden und unabhängig von der 1763 beschriebenen Transporttruhe (Q17).
 
 ## Bild und Ton
 
