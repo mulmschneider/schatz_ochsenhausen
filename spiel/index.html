@@ -11,6 +11,8 @@
   <div id="ziele"></div>
   <header>
    <button id="menu" aria-label="Menü"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+   <button id="buch" hidden aria-label="Notizbuch"><svg viewBox="0 0 24 24"><path d="M12 6Q6 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg></button>
+   <button id="hilfe" hidden aria-label="Hinweis">?</button>
    <button id="auge" hidden aria-label="Aktive Stellen anzeigen" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.5"/></svg></button>
   </header>
   <div id="titel">
@@ -22,5 +24,6 @@
  <section id="text" aria-live="polite"></section>
 </main>
 <dialog aria-labelledby="name"><button id="zu" aria-label="Schließen">×</button><h2 id="name"></h2><div id="inhalt"></div></dialog>
+<script src="abenteuer.js"></script>
 <script src="spiel.js"></script>
 </html>

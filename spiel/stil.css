@@ -49,3 +49,27 @@ main{display:flex;flex-direction:column;justify-content:flex-start;align-items:c
 #text:not(.start) button.primary{margin-top:0}
 #text p{margin-bottom:8px}
 @media(max-height:650px){#text:not(.start){padding:10px 12px;font-size:calc(1.05rem * var(--schrift))}}
+header{gap:7px;justify-content:flex-end}
+#menu{margin-right:auto}
+#buch,#hilfe{width:48px;height:48px}
+.kapitel{color:#7e5026;text-transform:uppercase;letter-spacing:.13em;font:bold .76rem Georgia;text-align:center;margin:0 0 7px}
+.aktionen{display:flex;flex-wrap:wrap;gap:6px}
+#text .aktionen button{margin:0;width:auto;flex:1 1 auto;padding:5px 9px;font-size:.94em}
+#text #bericht{text-align:center}
+.karte{position:absolute;top:23%;left:2%;width:96%;height:43%;background:#fff3d4;box-shadow:0 6px 20px #23190999;display:grid;grid-template-rows:17% 69% 14%;place-items:center;text-align:center;border:4px double #a77a4e}
+.karte svg{height:100%;margin:0}
+.karte small{font-size:clamp(12px,3.8cqw,20px)}
+.detail{display:block;width:100%;aspect-ratio:.68;object-fit:cover;margin-bottom:12px}
+#effekt.wand,#effekt.gang,#effekt.truhe,#effekt.museum,#effekt.keller{position:absolute;inset:0;pointer-events:none}
+.wand{background:radial-gradient(circle at var(--licht) 48%,transparent 14%,#27160894 76%)}
+.gang,.truhe{background:radial-gradient(ellipse at 55% 52%,transparent 12%,#20150b99 83%)}
+.museum{background:linear-gradient(115deg,transparent 28%,#fff5cd40 46%,transparent 55%);animation:glanz 7s alternate infinite}
+@keyframes glanz{to{translate:25%}}
+.keller:before{content:'';position:absolute;left:45%;top:55%;width:10%;height:1%;border:1px solid #fffbd9;border-radius:50%;animation:welle 2.4s infinite}
+@keyframes welle{to{transform:scale(4);opacity:0}}
+dialog a{color:var(--wald);font-weight:bold}
+.schild{position:absolute;top:56%;right:2%;padding:5px;background:#563920;color:#fff4d6;font:bold 3.5cqw Georgia;box-shadow:0 2px 3px #20150b66;border:2px solid #916b42}
+@media(prefers-reduced-motion:reduce){
+  #effekt{display:block;animation:none}
+  .blatt,.dampf,.keller:before{display:none}
+}
