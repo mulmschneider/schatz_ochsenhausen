@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const modal = document.querySelector('dialog');
 const key = 'ochsenhausen.v1.';
 const lines = {
-  einstieg: ['Schau, des Bild hab ich heut Morgen beim Aufräumen gefunden. Da hab ich noch drüben im Kloster geschafft.', 'meter'],
+  einstieg: ['Schau, des Bild hab ich heut Morgen beim Aufräumen gefunden. Damals haben sie mich öfter ins Kloster gerufen, wenn’s was zum Reparieren gab.', 'meter'],
   meter: ['Eigentlich hab ich ja meinen Meterstab gesucht. Jetzt weiß ich wieder, wo der lag. Auf der Werkbank neben dem Fotografen!', 'foto'],
   hof: ['Da unten, unter dem Hof, da sind wir als junge Kerle rumgestiegen. Einmal sind wir auf der anderen Straßenseite wieder rausgekommen.', 'familie'],
   familie: ['Und jetzt fällt mir ein, was ich dir schon lang erzählen wollt. Die Geschichte, die bei uns in der Familie immer erzählt worden ist.', 'schatz'],
@@ -93,7 +93,7 @@ function photo(){
   img.src='hof.webp';
   img.alt='Die Klosterkirche mit dem Uhrturm rechts';
   img.className='foto';
-  add(content,'p',step==='platz'?'Die Uhr am Turm, der geschwungene Giebel … genau hier hat er damals gestanden.':'Auf der Rückseite steht mit Bleistift „Unser erster Arbeitstag im Kloster“.');
+  add(content,'p',step==='platz'?'Die Uhr am Turm, der geschwungene Giebel … genau hier hat er damals gestanden.':'Auf der Rückseite steht mit Bleistift „Nach einem Auftrag im Kloster“.');
   if(step==='foto') button(content,'Weiter',()=>go('hof'),true);
 }
 const plan=`<svg class="plan" viewBox="0 0 300 146" role="img" aria-label="Skizze mit drei Kellerbögen. Von links nach rechts Fass, Rad und Ähre.">
@@ -201,22 +201,24 @@ function render(){
     return;
   }
   if(scenes[step]) return adventure();
-  target('Foto',85,70,26,15,photo);
-  target('Heft',45,68,46,16,notes);
+  if(step==='foto'||step==='skizze'){
+    target('Foto',85,70,26,15,photo);
+    target('Heft',45,68,46,16,notes);
+  }
   if(lines[step]){
     const [line,next]=lines[step];
     add(panel,'p','„'+line+'“');
     choice('Weiter  ›',next,true);
   } else switch(step){
-    case 'foto': button(panel,'Foto ansehen',photo,true); break;
+    case 'foto': add(panel,'p','Tippe auf das alte Foto im Bild. Das Auge oben rechts zeigt dir, was du antippen kannst.'); break;
     case 'frage':
       choice('Wohin denn?','wohin');
       choice('Wer war der Mann?','wer');
       break;
-    case 'skizze': button(panel,'Skizze ansehen',notes,true); break;
+    case 'skizze': add(panel,'p','Schau dir seine Skizze auf dem Tisch genauer an.'); break;
     case 'heft': choice('Heft und Foto mitnehmen','aufbruch',true); break;
     case 'aufbruch':
-      add(panel,'p','Das Auge zeigt aktive Stellen. Bei Rätseln gibt das Fragezeichen auf Wunsch einen Tipp. Dein Heft und das Foto hast du dabei.');
+      add(panel,'p','Heft und Foto sind eingepackt. Bei Rätseln gibt das Fragezeichen auf Wunsch einen Tipp.');
       choice('Zum Kloster  ›','platz',true);
   }
 }

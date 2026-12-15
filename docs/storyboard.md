@@ -14,7 +14,7 @@
 
 Nachmittagslicht von links, ein leise tickendes Pendel. Gegenüber sitzt dein älterer Verwandter. Er schiebt die Brille hoch und legt die Hand auf ein abgegriffenes Heft.
 
-> „Schau, des Bild hab ich heut Morgen beim Aufräumen gefunden. Da hab ich noch drüben im Kloster geschafft.“
+> „Schau, des Bild hab ich heut Morgen beim Aufräumen gefunden. Damals haben sie mich öfter ins Kloster gerufen, wenn’s was zum Reparieren gab.“
 
 > „Eigentlich hab ich ja meinen Meterstab gesucht. Jetzt weiß ich wieder, wo der lag. Auf dem Bild!“
 
@@ -47,13 +47,13 @@ Beide Wege führen hier zusammen. Er beugt sich vor.
 
 ## 2 · Der Klosterhof · 0:45
 
-Goldene Blätter wehen über den Kies. Links die Bank, mittig die Kirche, rechts ein Schild zum Museum. Schritte und ferne Glocken.
+Goldene Blätter wehen über den Kies. Links die Bank, mittig die Kirche, seitlich geht es in den Seitenhof. Schritte und ferne Glocken.
 
 **Kirchenfassade** zeigt optional den Vergleich mit dem Foto.
 
 > „Die Uhr am Turm, der geschwungene Giebel … genau hier hat er damals gestanden.“
 
-**Museumsschild** zeigt „Heute im Klostermuseum · Was in Kriegszeiten verborgen wurde“. **Eintreten** führt zu 3.
+**In den Seitenhof** wechselt zur seitlichen Kirchenansicht. Die linke Treppe beim kleinen Schild führt hinauf ins Museum. Rechts gibt es einen kurzen Hinweis auf das Schild.
 
 ## 3 · Im Klostermuseum · 2:30
 

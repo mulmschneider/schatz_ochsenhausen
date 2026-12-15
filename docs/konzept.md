@@ -10,7 +10,7 @@ Eine statische Webseite ohne Backend, im Hochformat aus der Egoperspektive. Der 
 
 ## Die Geschichte des Handwerkers
 
-Der über 80-jährige Verwandte hat im Kloster gearbeitet und in seiner Jugend Gänge erkundet. Er erzählt gern, springt zwischen Erinnerungen und spricht leicht oberschwäbisch. Seine praktische Erfahrung hilft beim letzten Rätsel. Der Humor liegt in seinen Abschweifungen. Wesentliche Hinweise werden im Notizbuch auf Hochdeutsch lesbar.
+Der über 80-jährige Verwandte kam für einzelne Handwerksaufträge ins Kloster und in seiner Jugend Gänge erkundet. Er erzählt gern, springt zwischen Erinnerungen und spricht leicht oberschwäbisch. Seine praktische Erfahrung hilft beim letzten Rätsel. Der Humor liegt in seinen Abschweifungen. Wesentliche Hinweise werden im Notizbuch auf Hochdeutsch lesbar.
 
 Figur und Wohnstube frei gestalten. Keine Namen, genaue Tätigkeit, Adresse, identifizierenden Fotos oder biografischen Einzelheiten. Seine Erkundungen kennt er aus eigener Erfahrung, die Geschichte des Maurers vom Hörensagen. Der Krummbach ist seine Vermutung.
 

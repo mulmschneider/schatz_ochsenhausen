@@ -1,7 +1,7 @@
 // Pro Szene: Schauplatz, Text und Aktionen. Bildziele in Prozent der Illustration.
 const ort = {
   hof:['Klosterhof','Herbstlaub vor der gelb-weißen Klosterkirche'],
-  hofgang:['Zum Museum','Durch den Kreuzgang zum Museum'],
+  hofgang:['Der Seitenhof','Vor der gelben Kirchenfassade führen zwei Treppen hinauf. Links hängt ein kleines Schild.'],
   museum:['Klostermuseum','Ochsenbild links, drei Medaillons in der Mitte, Kartentisch rechts'],
   tuer:['Kellerzugang','Eine Tür mit einem geschnitzten Rad führt zu einer Treppe'],
   gang:['Unter der Straße','Seitentreppe links neben dem langen Ziegelgang'],
@@ -18,16 +18,17 @@ const tips = {
   wand:['Worauf achtet ein Maurer? Vergleiche die Fugen am Rand der Bögen.','Klopfe am rechten Bogen. Dort sind die Fugen versetzt.']
 };
 const scenes = {
-  platz:['hof','Der Klosterhof. Auf der anderen Seite des Platzes geht es zum Museum.',[
-    ['Foto vergleichen',()=>photo(),[45,49,50,37,'Kirche']],['Zum Museum','schild',[86,58,25,26,'Museum']]]],
-  schild:['hofgang','Heute im Klostermuseum · Was in Kriegszeiten verborgen wurde',[
-    ['Eintreten','museum',[75,50,38,38,'Tür']],['Zurück','platz']]],
+  platz:['hof','Die Kirche sieht noch aus wie auf dem Foto. Das Klostermuseum liegt im Seitenhof.',[
+    ['Foto vergleichen',()=>photo(),[45,49,50,37,'Kirche']],['In den Seitenhof','schild']]],
+  schild:['hofgang','Heute im Klostermuseum · Was in Kriegszeiten verborgen wurde. Wo ist der Eingang?',[
+    ['Museum','museum',[21,63,33,19]],
+    ['Tür',()=>detail('Die rechte Tür','Hier geht es nicht ins Museum. Wo hängt das kleine Schild?'),[87,63,25,19]],['Zurück','platz']]],
   museum:['museum','Zwischen den Vitrinen liegt ein alter Plan. Was wurde damals in Sicherheit gebracht?',[
     ['Ochsenbild',()=>detail('Die Gründungssage','Der Sage nach vergruben Nonnen eine Truhe auf dem Feld. Ein Bauer und sein Ochse fanden sie beim Pflügen. Dieser Schatz war also schon wieder da.'),[18,43,33,30]],
     ['Tafel','tafel',[51,44,24,32]],['Kartentisch','direkt',[81,56,35,27,'Plan']]]],
   tafel:['museum','1624 kamen die Reliquien von Innozenz, Maximus und Emerentiana nach Ochsenhausen. Im Dreißigjährigen Krieg wurden sie in unterirdischen Gewölben versteckt.',[['Weiter','erhalten']]],
   erhalten:['museum','Alle drei sind erhalten. Wo genau sie damals lagen, ist unbekannt.',[['Weiter','spur']]],
-  spur:['museum','Es gab also Verstecke. Ob damals noch etwas anderes in Sicherheit gebracht wurde?',[['Zum Kartentisch','karte'],['Zur Ausstellung','museum']]],
+  spur:['museum','Es gab also Verstecke. Vielleicht verrät der Plan mehr.',[['Kartentisch','karte',[81,56,35,27,'Plan']],['Zur Ausstellung','museum']]],
   karte:['museum','An welchem Keller hätte der Maurer fließendes Wasser hören können?',[
     ['Fass',abseits],['Rad','team'],['Ähre',abseits]]],
   team:['museum','Hier würde ich anfangen. Ich zeige die Skizze dem Museumsteam. Gemeinsam dürfen wir hinunter.',[['Zum Keller','tuer']]],
@@ -48,7 +49,7 @@ const scenes = {
     ['Mitte',()=>knock(50,'Massiv. Auch hier liegen die Steine Reihe an Reihe.'),[50,47,28,42]],
     ['Rechts','hohl',[83,47,28,42]]]],
   hohl:['wand','Das klingt hohl! Unter dem Bogen enden die alten Fugen. Die nächsten beginnen eine Handbreit höher.',[['Dem Team zeigen','wochen']]],
-  wochen:['wand','Einige Wochen später. Fachleute haben den Durchgang untersucht und vorsichtig geöffnet. Heute darf ich wieder mit hinunter.',[['Durch den Bogen','truhe',[83,47,28,42,'Bogen']]]],
+  wochen:['wand','Einige Wochen später. Fachleute haben den Durchgang untersucht und vorsichtig geöffnet. Heute darf ich wieder mit hinunter.',[['Durch den Bogen','truhe']]],
   truhe:['truhe','Im Licht tanzt Staub. Auf der Truhe glänzt der Ochse.',[['Truhe öffnen','fund',[50,60,76,30,'Truhe']]]],
   fund:['fund','Er hatte recht. Hinter der Mauer stand wirklich eine Truhe.',[
     ['Kelch',()=>detail('Der Silberkelch','Unter dem Fuß ist ein kleiner Ochse eingraviert.',27),[26,53,39,34]],
@@ -132,7 +133,6 @@ function adventure(){
   $('szene').src=image+'.webp';
   $('szene').alt=alt;
   $('effekt').className=image;
-  if(step==='platz') add(document.getElementById('effekt'),'span','Museum →').className='schild';
   if(image==='wand') $('effekt').style.setProperty('--licht',step==='wand'?'50%':'83%');
   $('buch').hidden=false;
   $('hilfe').hidden=!tips[step];
@@ -148,12 +148,15 @@ function adventure(){
     add(map,'small','〰 Krummbach · Spielskizze');
   }
   add(panel,'p',message).id='bericht';
+  if(step==='karte'||actions.some(([, ,rect])=>rect)){
+    add(panel,'small','Das Auge oben rechts zeigt dir, wo du tippen kannst.').className='suchhilfe';
+  }
   const row=add(panel,'div','');
   row.className='aktionen';
   actions.forEach(([label,next,rect],index)=>{
     const act=typeof next==='function'?next:()=>go(next==='direkt'?(seen.has('spur')?'karte':'tafel'):next);
-    button(row,label,act,actions.length===1);
-    if(step==='karte') target(label,17+33*index,44,28,17,act);
+    if(step==='karte') target(label,23+27*index,44,25,17,act);
     else if(rect) target(rect[4]||label,...rect.slice(0,4),act);
+    else button(row,label,act,actions.length===1);
   });
 }
