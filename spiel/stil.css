@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+:root{--wald:#244435;--papier:#fff5da;--tinte:#402813;--schrift:1}
+body{margin:0;color:var(--tinte);background:radial-gradient(ellipse,#f5e1ba,#bea581);font:calc(1.2rem * var(--schrift))/1.32 Georgia,serif}
+main{width:min(100%,max(320px,56.25dvh));margin:auto;min-height:100dvh;background:#f9e6bf;container-type:inline-size;box-shadow:0 0 65px #46260750}
+#bild{position:relative;aspect-ratio:9/16;overflow:hidden}
+#szene{width:100%;height:100%;display:block}
+header{position:absolute;inset:max(12px,env(safe-area-inset-top)) 14px auto;display:flex;justify-content:space-between;z-index:2;pointer-events:none}
+button{color:var(--wald);font:inherit;font-weight:bold;min-height:48px;min-width:48px;border:1.5px solid;border-radius:12px;padding:8px 16px;cursor:pointer;background:var(--papier);touch-action:manipulation}
+button:hover{filter:brightness(.96)}
+button:focus-visible{outline:4px solid #1979af;outline-offset:2px}
+button:active{scale:.98}
+header button,#zu{pointer-events:auto;border-radius:50%;box-shadow:0 2px 6px #542a1255;padding:0;border:1px solid #b68b53}
+svg{width:23px;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+#titel{position:absolute;inset:0 0 auto;text-align:center;padding:6cqw 0 10cqw;background:linear-gradient(#fff5dcfa 15%,#fff5dcdf 68%,transparent);pointer-events:none}
+.ornament{display:flex;align-items:center;justify-content:center;gap:8px;color:#986026;font-size:4cqw}
+.ornament:before,.ornament:after{content:'';background:currentColor;width:14%;height:1px}
+h1{font-size:8cqw;line-height:1;margin:1cqw auto;color:#203e31;letter-spacing:-.04em}
+em{font-size:1.88em;font-weight:normal}
+strong{font-size:4.7cqw;letter-spacing:.045em}
+#text{position:relative;margin:-36cqw 3cqw 0;padding:14px 16px max(14px,env(safe-area-inset-bottom));border-radius:8px;box-shadow:0 3px 14px #4e29194d,inset 0 0 0 4px #fff3da,inset 0 0 0 5px #c8995966}
+#text,dialog{background:linear-gradient(115deg,#fff9e9,#ffefce)}
+#text.start{box-shadow:none;background:none;text-align:center}
+p{margin:0 0 12px}
+#text button,dialog div button{display:block;width:100%;margin-top:8px}
+.primary,[aria-pressed=true]{background:var(--wald);color:#fff7de;border-color:var(--wald)}
+#text .primary{width:auto;margin-left:auto}
+#text.start .primary{margin:0 auto;font-size:1.15em;border-radius:40px;padding:13px 34px;box-shadow:0 0 0 2px #e6be79,0 5px 15px #47250775;border:3px double #f2d89e}
+#text.start p{background:var(--papier);border-radius:6px;margin-top:12px}
+#ziele button{position:absolute;transform:translate(-50%,-50%);background:transparent;border:0;padding:0}
+#ziele button span{opacity:0;background:#fff4d6;color:var(--wald);box-shadow:0 0 0 2px #623c1e,0 3px 8px #0005;padding:5px;border-radius:6px;font-size:16px}
+#ziele.an span,#ziele button:focus-visible span{opacity:1}
+dialog{color:inherit;width:min(92%,430px);border:1px solid #986026;border-radius:14px;padding:20px;max-height:90dvh}
+dialog::backdrop{background:#271f18a8}
+#zu{float:right;font-size:26px}
+h2{font-size:1.28em;margin:8px 0 22px}
+.foto{display:block;width:95%;margin:16px auto;aspect-ratio:1.35;object-fit:cover;filter:grayscale(1) sepia(.5);border:7px solid white;box-shadow:0 3px 8px #4326;rotate:-2deg}
+.plan{display:block;width:100%;stroke:#634c36;stroke-width:1.6;margin:1em auto}
+.blatt,.dampf{position:absolute;pointer-events:none;left:13%;top:-5%;width:14px;height:24px;border-radius:100% 0;background:#bd5e16;animation:flug 10s infinite linear}
+.blatt:nth-child(2){animation-delay:-4s;left:4%;background:#da8c26}
+.dampf{top:62%;left:10%;width:8px;height:37px;background:#fff;filter:blur(4px);animation:steigen 3s infinite}
+@keyframes flug{50%{transform:translate(24cqw,75cqw) rotate(350deg)}100%{transform:translate(8cqw,190cqw) rotate(690deg)}}
+@keyframes steigen{0%{opacity:0}40%{opacity:.7}100%{opacity:0;transform:translate(8px,-40px)}}
+@media(prefers-reduced-motion:reduce){#effekt{display:none}}
+#text:focus{outline:none} #text:not(.start){margin-top:-35cqw} #text.start{margin-top:-28cqw} main{padding-bottom:10px}
+main{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0}
+#bild{width:var(--width,100%);flex:none}
+#text:not(.start){width:94%;margin:calc(-.36 * var(--width,100%)) 0 6px}
+#text.start{width:94%;margin-bottom:0}
+#text:not(.start) button.primary{margin-top:0}
+#text p{margin-bottom:8px}
+@media(max-height:650px){#text:not(.start){padding:10px 12px;font-size:calc(1.05rem * var(--schrift))}}
