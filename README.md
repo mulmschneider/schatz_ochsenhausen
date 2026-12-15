@@ -9,3 +9,5 @@ Ein alter Handwerker erzählt von einem Maurer, der mit verbundenen Augen durch 
 - [Technisches Konzept und Prüfplan für den Prototyp](docs/technik.md)
 - [Historische Hintergrundrecherche mit Quellenverzeichnis](docs/kloster_ochsenhausen_recherche.md)
 - [Stilvergleich im Gewölbe](docs/stilvergleich.png) · gewählt ist die rechte Ansicht
+
+[Anleitung zur Veröffentlichung über GitHub Actions](release/README.md)
