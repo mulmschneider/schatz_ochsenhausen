@@ -2,11 +2,15 @@ name: Spiel auf GitHub Pages veröffentlichen
 on:
   push:
     branches: [main]
-    paths: ['spiel/**', '.github/workflows/pages.yml']
+    paths: ['spiel/**', '.github/workflows/pages.yml', 'release/previews.py']
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, closed, edited]
   workflow_dispatch:
 
 permissions:
   contents: read
+  pull-requests: read
 
 concurrency:
   group: pages
@@ -19,7 +23,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
+      - name: Hauptspiel und offene Vorschauen zusammenstellen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 release/previews.py
       - name: Spieldateien prüfen
         run: |
           for file in index.html stil.css spiel.js hof.webp stube.webp; do
@@ -28,7 +37,7 @@ jobs:
           node --check spiel/spiel.js
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: spiel
+          path: site
   deploy:
     needs: package
     runs-on: ubuntu-latest
