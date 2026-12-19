@@ -14,7 +14,7 @@
 
 Nachmittagslicht von links, ein leise tickendes Pendel. Gegenüber sitzt dein älterer Verwandter. Er schiebt die Brille hoch und legt die Hand auf ein abgegriffenes Heft.
 
-> „Schau, des Bild hab ich heut Morgen beim Aufräumen gefunden. Da hab ich noch drüben im Kloster geschafft.“
+> „Schau, des Bild hab ich heut Morgen beim Aufräumen gefunden. Damals haben sie mich öfter ins Kloster gerufen, wenn’s was zum Reparieren gab.“
 
 > „Eigentlich hab ich ja meinen Meterstab gesucht. Jetzt weiß ich wieder, wo der lag. Auf dem Bild!“
 
@@ -37,7 +37,7 @@ Beide Wege führen hier zusammen. Er beugt sich vor.
 
 > „Ich sag dir, des war der Krummbach. Schau, hier hab ich damals die Keller eingezeichnet.“
 
-**Skizze ansehen** vergrößert drei kleine Gewölbezeichnungen mit den Zeichen Fass, Rad und Ähre.
+**Skizze ansehen** vergrößert drei kleine Gewölbezeichnungen mit den Zeichen Fass, Rad und Ähre. Unter der Skizze ist das Türzeichen mit Kirche und Ochse abgezeichnet. Im Museum erkennt die Spielfigur das Motiv auf einem Bibliotheksstempel wieder.
 
 > „Und falls du mal vor so einer Mauer stehst, schau auf die Fugen. Wo einer später zugemauert hat, laufen die oft anders.“
 
@@ -47,13 +47,13 @@ Beide Wege führen hier zusammen. Er beugt sich vor.
 
 ## 2 · Der Klosterhof · 0:45
 
-Goldene Blätter wehen über den Kies. Links die Bank, mittig die Kirche, rechts ein Schild zum Museum. Schritte und ferne Glocken.
+Goldene Blätter wehen über den Kies. Links die Bank, mittig die Kirche, seitlich geht es in den Seitenhof. Schritte und ferne Glocken.
 
 **Kirchenfassade** zeigt optional den Vergleich mit dem Foto.
 
 > „Die Uhr am Turm, der geschwungene Giebel … genau hier hat er damals gestanden.“
 
-**Museumsschild** zeigt „Heute im Klostermuseum · Was in Kriegszeiten verborgen wurde“. **Eintreten** führt zu 3.
+**In den Seitenhof** wechselt zur seitlichen Kirchenansicht. Die linke Treppe beim kleinen Schild führt hinauf ins Museum. Rechts gibt es einen kurzen Hinweis auf das Schild.
 
 ## 3 · Im Klostermuseum · 2:30
 
@@ -75,91 +75,52 @@ Eintrag im Heft „Die drei Reliquien sind erhalten. Die Geschichte vom Maurer b
 
 ### Rätsel 1 · Wo anfangen?
 
-Auf dem Tisch liegt ein vereinfachtes Schaubild mit der Beschriftung „Krummbach · Wasser für das Kloster seit dem 15. Jahrhundert“ (Q15, Q16). Die Heftskizze liegt passgenau darüber. Die gewellte Linie führt am mittleren Keller mit dem Rad entlang. Fass links und Ähre rechts liegen deutlich abseits. Keine realen Wege.
+Auf dem Kartentisch liegt eine Spielskizze mit Kirchengrundriss. Der blaue Krummbach führt rechts am Weiher vorbei um den Chor nach links zum Rad. Fass und Ähre liegen oben links. Der Bachlauf orientiert sich an Lutz Dietrich Herbst, „Der Krummbach von Ochsenhausen“, S. 18. Die Kellerzeichen und ihre Standorte sind erfunden.
 
 > „An welchem Keller hätte der Maurer fließendes Wasser hören können?“
 
 - **Fass** oder **Ähre** → „Von hier ist es ein gutes Stück bis zum Wasser.“ Erneute Wahl.
-- Hinweis „Folge der gewellten Linie auf dem Plan.“
-- Lösung „Tippe auf das Rad. Hier verläuft der Krummbach direkt am Keller.“
-- **Rad** → „Hier würde ich anfangen. Ich zeige die Skizze dem Museumsteam.“
+- Hinweis „Folge dem blauen Bach vom Weiher aus. Welches Zeichen liegt direkt am Wasser?“
+- Lösung „Tippe unten links auf das Rad am Krummbach.“
+- **Rad** → „Das Rad! Der Krummbach trieb früher die Klostermühle an. Ich zeige die Skizze dem Museumsteam.“
 
 **Mit dem Museumsteam hinuntergehen** führt zu 4. Das Team begleitet die Erkundung außerhalb des Bildes.
 
 ## 4 · Der Kellerzugang · 0:45
 
-Eine schwere Tür schwingt auf. Ein eingeritztes Rad am Türpfosten, dahinter breite Stufen. Die Geräusche aus dem Museum verklingen.
+Durch die offene Radtür klingt Musik. **Treppe** und **Taschenlampe einschalten** führen zum Gewölbegang.
 
-**Rad** zeigt optional „Das Zeichen aus seinem Heft.“ **Treppe** öffnet den Blick ins Gewölbe.
+## 5 · Gewölbegang · 1:45
 
-> „Die letzten Stufen glänzen feucht. Unten verliert sich der Gang im Dunkeln.“
+Die verschlossene Seitentür und das Fenster erzählen auf Wunsch von Grablege und angeblichem Fluchtgang. **Gang** führt zu drei Türen.
 
-**Taschenlampe einschalten** führt zu 5. Sie bleibt eingeschaltet.
+### Rätsel 2 · Das Zeichen
 
-## 5 · Unter der Straße · 1:00
-
-Im Lichtkegel schweben Staubkörnchen. Über dem Ziegelbogen rumpelt ein Fahrzeug vorbei. Eine Seitenöffnung gibt den Blick auf eine Treppe nach oben frei.
-
-**Seitentreppe** zeigt „Oben fällt Licht durch ein Kellerfenster. Das muss schon das nächste Gebäude sein.“ Die Skizze ergänzt sich beim Durchqueren.
-
-**Gang geradeaus** zeigt „Hier hört seine Zeichnung auf. Vor mir teilt sich der Gang.“ Weiter zu 6.
+Links drei Pferdeköpfe, in der Mitte Kirche und Ochse aus dem Heft, rechts ein Kreuz. Wer rechts lauscht, hört die Orgel. Nur die mittlere Tür führt weiter. Alle Geräusche werden auch im Text beschrieben.
 
 ## 6 · Die Weggabelung · 1:30
 
-Zwei gleich helle Bögen, links ein Holzpfosten, rechts ein heller Stein. Im Stand nur leiser Hall. Beim Antippen eines Bogens erscheint der jeweilige Text zugleich mit dem Geräusch. **Zurück** wechselt zur Auswahl, **Hineingehen** folgt dem gewählten Gang.
+### Rätsel 3 · Was hörte der Maurer?
 
-### Rätsel 2 · Was hörte der Maurer?
+Links tropft es hinter der Holztür. Rechts rauscht es ununterbrochen. **Zurück** wechselt zur Auswahl, **Hineingehen** folgt dem gewählten Weg.
 
-- **Linker Bogen** → „Plitsch. Dann ist es still. Erst nach einer Weile fällt der nächste Tropfen.“ Hineingehen führt zu 7.
-- **Rechter Bogen** → „Ein leises Rauschen. Es fließt und fließt, ohne Pause.“ Hineingehen führt zu 8.
-- Hinweis „Was hat der Maurer die ganze Zeit gehört?“
-- Lösung „Nimm den rechten Gang mit dem gleichmäßigen Rauschen.“
+## 7 · Leerer Saal · 0:45 optional
 
-## 7 · Vorratskeller · 0:30 optional
-
-Ein Tropfen fällt in eine Holzwanne. Kleine Ringe laufen bis zum Rand. Hinter den Fässern endet der Raum.
-
-**Wanne** zeigt „Da ist der Tropfen. Hier fließt kein Bach.“ **Zurück zur Gabelung** führt mit einem Tippen zu 6. Beide Bögen bleiben zugänglich.
+Die Pfütze zeigt, woher das Tropfen kommt. **Klatschen** lässt den kahlen Saal nachhallen. Zurück zur Gabelung.
 
 ## 8 · Das letzte Gewölbe · 2:00
 
-Das Rauschen ist jetzt ganz nah. Drei breite, geschlossene Bogenfelder liegen nebeneinander im Streiflicht. Der Lichtkegel folgt dem Antippen. Das Auge markiert alle drei Flächen gleich.
+### Rätsel 4 · Die Fugen
 
-> „Hier ist das Wasser am lautesten. Aber wo soll es weitergehen?“
-
-### Rätsel 3 · Die Fugen
-
-- **Links** → „Ein kurzer, dumpfer Schlag. Die Fugen laufen bis zum Rand durch.“
-- **Mitte** → „Massiv. Auch hier liegen die Steine Reihe an Reihe.“
-- **Rechts** → „Das klingt hohl! Unter dem Bogen enden die alten Fugen. Die nächsten beginnen eine Handbreit höher.“
-
-Die versetzten Fugen sind von Anfang an sichtbar. Die beiden massiven Felder bleiben erneut prüfbar.
-
-Hinweis „Weißt du noch, worauf ein Maurer schaut? Vergleiche die Fugen am Rand der Bögen.“
-
-Lösung „Klopfe am rechten Bogen. Dort sind die Fugen versetzt.“
-
-Nach dem hohlen Klang erscheint **Dem Team zeigen**. Eine Bleistiftskizze der Mauer überblendet das Bild.
-
-> „Einige Wochen später. Fachleute haben den Durchgang untersucht und vorsichtig geöffnet. Heute darf ich wieder mit hinunter.“
-
-**Durch den Bogen** führt zu 9.
+Feuchter Putz links, zugemauertes Fenster in der Mitte, schwach erkennbarer Bogen rechts. Nur dort sind die Fugen versetzt und der Klopfton hohl. **Dem Team zeigen** führt zum Zeitsprung. Fachleute untersuchen und öffnen die Mauer.
 
 ## 9 · Die Schatzkammer · 1:30
 
-Hinter dem Durchgang steht eine kleine eisenbeschlagene Holztruhe. Der Wasserklang wird leiser. Das Licht streift das Wappen auf dem Deckel.
-
-**Truhe öffnen** hebt den Deckel mit leisem Knarren. Kein weiteres Schloss. In passgenauen Fächern liegen ein silberner Kelch und ein kleines vergoldetes Kreuz. Beide Stücke sind erfunden.
-
-> „Er hatte recht. Hinter der Mauer stand wirklich eine Truhe.“
-
-**Kelch** zeigt „Am Fuß ist ein kleiner Ochse eingraviert.“ **Kreuz** zeigt „Im Licht glänzen noch Reste der Vergoldung.“ Beide Nahansichten sind freiwillig.
-
-**Fund übergeben** zeigt „Das Team dokumentiert und sichert den Fund. Die Truhe und ihr Inhalt werden dem Klostermuseum übergeben.“ Weiter zu 10.
+Auf einem Steinsockel liegen morsche Bretter mit rostigen Beschlägen. **Truhenreste** zeigt den Fund. Kelch, Kreuz, Kästchen und Münzen lassen sich einzeln betrachten. **Fund übergeben** ist sofort möglich. Das Team dokumentiert und sichert die Stücke.
 
 ## 10 · Wieder im Museum · 1:00
 
-„Einige Monate später.“ Dieselbe Vitrine wie in Szene 3. Darin die geöffnete Truhe, daneben die Skizze. Der alte Mann schaut über seine Lesebrille. Seine Hand zeichnet den Verlauf des Wassers auf dem Glas nach.
+Einige Monate später zeigt der alte Mann auf die restaurierten Stücke in der Vitrine.
 
 > „Ja, schau dir des an. Da bin ich als junger Kerl womöglich direkt dran vorbeigelaufen.“
 
@@ -181,8 +142,8 @@ Vom Titel bis „Ende“ einschließlich Übergängen und Lesezeit. Der optional
 
 | Weg | Planzeit | Reserve bis 20 Minuten |
 |---|---:|---:|
-| Direkt | 13:45 | 6:15 |
-| Mit einem Besuch im Vorratskeller | 14:15 | 5:45 |
+| Direkt | 14:30 | 5:30 |
+| Mit einem Besuch im leeren Saal | 15:15 | 4:45 |
 
 Schätzungen, keine Messwerte. Für den ersten Test mehrere Personen unterschiedlichen Alters ohne Adventure-Erfahrung einzeln auf dem eigenen Smartphone spielen lassen, darunter mindestens einen Durchlauf ohne Ton. Keine mündliche Anleitung. Zeit pro Szene, Fehlwege, manuelle Hilfen, Abbrüche und längsten Gesamtlauf erfassen. Beide Gesprächswege und die Rückkehr aus 7 prüfen.
 
