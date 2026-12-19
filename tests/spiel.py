@@ -82,6 +82,7 @@ with sync_playwright() as pw:
   find('Fenster')
   click('Schließen')
   find('Gang')
+  assert p.locator('#szene').get_attribute('src')=='zeichen.webp?v=7212e818'
   p.locator('#szene').evaluate('img=>img.decode()')
   tap_image(.16,.42)
   assert 'Drei Pferde' in p.locator('#name').inner_text()

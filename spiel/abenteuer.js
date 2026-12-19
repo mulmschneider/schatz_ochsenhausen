@@ -176,7 +176,7 @@ function sceneSound(){
 function adventure(){
   const [image,message,actions]=scenes[step];
   const [title,alt]=ort[image];
-  $('szene').src=image+'.webp';
+  $('szene').src=image+'.webp'+(image==='zeichen'?'?v=7212e818':'');
   $('szene').alt=alt;
   $('effekt').className=image;
   if(image==='wand') $('effekt').style.setProperty('--licht',step==='wand'?'50%':'83%');
