@@ -17,7 +17,7 @@ const ort = {
   hofgang:['Der Seitenhof','Vor der gelben Kirchenfassade führen zwei Treppen hinauf. Links hängt ein kleines Schild.'],
   karte:['Der Krummbach','Spielskizze mit Kirchengrundriss. Der blaue Bach führt rechts am Weiher vorbei, um den Chor und nach links zum Rad. Fass und Ähre liegen oben links.'],
   museum:['Klostermuseum','Ochsenbild links, drei Medaillons in der Mitte, Kartentisch rechts'],
-  tuer:['Kellerzugang','Eine Tür mit einem geschnitzten Rad führt zu einer Treppe'],
+  tuer:['Kellerzugang','Links ist ein Mühlrad in die offene Holztür geschnitzt. Steinstufen führen hinunter ins Gewölbe.'],
   gang:['Gewölbegang','Ein heller Gang mit Kreuzrippen, links eine Seitentür, rechts Fenster und geradeaus eine Holztür.'],
   zeichen:['Die drei Türen','Links drei Pferde, in der Mitte Kirche und Ochse, rechts ein Kreuz.'],
   gabel:['Weggabelung','Links eine Holztür, rechts biegt ein schmaler Gang ab.'],
@@ -49,7 +49,7 @@ const scenes = {
     ['Fass',abseits,[15,29,19,12]],['Ähre',abseits,[38,29,19,12]],['Rad','team',[10,70,19,12]]]],
   team:['museum','Das Rad! Der Krummbach trieb früher die Klostermühle an. Ich zeige die Skizze dem Museumsteam. Gemeinsam dürfen wir hinunter.',[['Zum Keller','tuer']]],
   tuer:['tuer','Die schwere Tür steht offen. Von drinnen klingt leise Musik.',[
-    ['Rad',()=>detail('Das Rad','Das Zeichen aus seinem Heft!'),[28,40,33,26]],['Treppe','stufen',[58,68,73,21]]]],
+    ['Rad',()=>detail('Das Rad','Das Zeichen aus seinem Heft!'),[14,33,26,23]],['Treppe','stufen',[59,65,72,28]]]],
   stufen:['tuer','Hinter der Treppe geht es um die Ecke. Für die dunklen Gänge habe ich eine Lampe dabei.',[['Taschenlampe einschalten','gang']]],
   gang:['gang','Die Musik verstummt. Unter den hohen Bögen hallt jeder Schritt. Wo geht es weiter?',[
     ['Seitentür',()=>detail('Die verschlossene Tür','„Dahinter soll eine Grablege sein“, erzählt meine Begleitung. Wir lassen die Tür geschlossen.'),[24,49,22,25]],
