@@ -3,9 +3,9 @@ on:
   push:
     branches: [main]
     paths: ['spiel/**', '.github/workflows/pages.yml', 'release/previews.py']
-  pull_request_target:
-    branches: [main]
-    types: [opened, reopened, synchronize, closed, edited]
+  workflow_run:
+    workflows: ['Pages-Vorschau anfordern']
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -18,7 +18,12 @@ concurrency:
 
 jobs:
   package:
-    if: github.event.repository.private == false
+    # Only use the completion signal. Never load branch artifacts or run branch code.
+    if: >-
+      github.ref == 'refs/heads/main' && github.event.repository.private == false &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
