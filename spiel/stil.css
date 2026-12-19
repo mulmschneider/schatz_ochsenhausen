@@ -88,3 +88,4 @@ dialog a{color:var(--wald);font-weight:bold}
 }
 #bild:has(.karte){margin-top:60px;overflow:visible}
 #bild:has(.karte) header{top:-54px;inset-inline:4px}
+.ende + #ziele .stempel{top:16%;left:44%;width:19%}

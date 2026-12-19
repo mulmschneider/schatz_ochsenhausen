@@ -25,7 +25,7 @@ const ort = {
   wand:['Das letzte Gewölbe','Links feuchter Putz, mittig ein vermauertes Fenster, rechts ein schwacher Bogen mit versetzten Fugen.'],
   truhe:['Schatzkammer','Auf einem Steinsockel glänzt Gold zwischen morschen Brettern.'],
   fund:['Der Fund','Links ein Kelch, rechts ein Kreuz, darunter ein Kästchen und Münzen.'],
-  ende:['Im Klostermuseum','Der alte Mann zeigt lächelnd auf die restaurierten Stücke in der Vitrine.']
+  ende:['Im Klostermuseum','Der alte Mann steht lächelnd neben der Vitrine und präsentiert mit offener Hand die restaurierten Fundstücke. Durchs Fenster sieht man die weiß-gelbe Fassade gegenüber.']
 };
 const tips = {
   zeichen:['Vergleiche die Türen mit der Zeichnung im Notizbuch.','Wähle die mittlere Tür mit Kirche und Ochse.'],
