@@ -75,10 +75,8 @@ dialog a{color:var(--wald);font-weight:bold}
 .detail{position:absolute;max-width:none}
 .siegel{width:88px;display:block;margin:auto;stroke-width:3;color:#69421f}
 .ornament .siegel{width:13cqw;margin:0}
-.tueren,.stempel{position:absolute;pointer-events:none}
-.tueren{display:flex;top:44%;left:-1%;width:102%}
-.tueren .siegel,.stempel .siegel{background:radial-gradient(#ffe4a8,#c89757);border-radius:50%;box-shadow:0 3px 6px #241604aa}
-.tueren .siegel{width:20%;color:#482509}
+.stempel{position:absolute;pointer-events:none}
+.stempel .siegel{background:radial-gradient(#ffe4a8,#c89757);border-radius:50%;box-shadow:0 3px 6px #241604aa}
 .stempel{left:36%;width:28%;top:32%;transform:rotate(-9deg)}
 .stempel .siegel{width:100%;background:#fff0ca}
 @media(max-height:650px){

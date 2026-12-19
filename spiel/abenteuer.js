@@ -8,9 +8,6 @@ const seal=medallion('Kirche mit zwei Türmen und einem Ochsen',`
   <path d="M22 60V35l8-16 8 16v8l12-10 12 10v-8l8-16 8 16v24M22 35h16m24 0h16M30 43v6m40-6v6M46 54v-5q4-8 8 0v5"/>
   <path fill="currentColor" d="M32 79V65q0-6 7-6h20l5 4-6 8H39l-2 8m6-10 3 10m8-10 1 10m2-10 5 9M36 60q-7-4-10 8M62 61q7-5 14 0l-4 10h-7z"/>
   <path d="M65 61q-9-3-7-9m16 9q9-2 8-9"/>`);
-const horses=medallion('Drei Pferdeköpfe',[[20,24],[49,24],[35,52]].map(([x,y])=>
-  `<path transform="translate(${x} ${y})" fill="currentColor" d="M4 23Q14 15 11 11L2 15 0 11 10 3V0l5 3 4-3-1 5q8 6 8 18Z"/>`).join(''));
-const cross=medallion('Kreuz','<path fill="currentColor" d="M43 18h14v19h19v13H57v31H43V50H24V37h19z"/>');
 
 const ort = {
   hof:['Klosterhof','Herbstlaub vor der gelb-weißen Klosterkirche'],
@@ -19,7 +16,7 @@ const ort = {
   museum:['Klostermuseum','Ochsenbild links, drei Medaillons in der Mitte, Kartentisch rechts'],
   tuer:['Kellerzugang','Links ist ein Mühlrad in die offene Holztür geschnitzt. Steinstufen führen hinunter ins Gewölbe.'],
   gang:['Gewölbegang','Ein heller Gang mit Kreuzrippen, links eine Seitentür, rechts Fenster und geradeaus eine Holztür.'],
-  zeichen:['Die drei Türen','Links drei Pferde, in der Mitte Kirche und Ochse, rechts ein Kreuz.'],
+  zeichen:['Die drei Türen','Links sind drei Pferdeköpfe ins Holz geschnitzt, geradeaus eine Kirche mit Ochse. Rechts führen Stufen zur Tür mit Eisenkreuz.'],
   gabel:['Weggabelung','Links eine Holztür, rechts biegt ein schmaler Gang ab.'],
   keller:['Der leere Saal','Von der Decke tropft Wasser in eine Pfütze.'],
   wand:['Das letzte Gewölbe','Links feuchter Putz, mittig ein vermauertes Fenster, rechts ein schwacher Bogen mit versetzten Fugen.'],
@@ -56,9 +53,9 @@ const scenes = {
     ['Fenster',()=>detail('Im Licht','„Manche erzählen von einem Fluchtgang bis weit aus dem Kloster hinaus. Ob das stimmt? Ich bin da skeptisch.“'),[78,40,28,34]],
     ['Gang','zeichen',[49,49,26,32]]]],
   zeichen:['zeichen','Drei Türen. Welches Zeichen hat er damals abgezeichnet?',[
-    ['Pferde',()=>detail('Drei Pferde','Von drei Pferden auf einem Wappen hat das Museumsteam schon erzählt. Aber sah seine Zeichnung so aus?'),[16,53,29,33]],
-    ['Kirche','gabel',[50,53,29,33]],
-    ['Kreuz',()=>{organ();detail('Zur Kirche','Durch die Tür dringen leise Orgeltöne. Hier geht es offenbar zur Kirche.');},[84,53,29,33]]]],
+    ['Pferde',()=>detail('Drei Pferde','Von drei Pferden auf einem Wappen hat das Museumsteam schon erzählt. Aber sah seine Zeichnung so aus?'),[17,51,32,55]],
+    ['Kirche','gabel',[56,50,31,39]],
+    ['Kreuz',()=>{organ();detail('Zur Kirche','Durch die Tür dringen leise Orgeltöne. Hier geht es offenbar zur Kirche.');},[89,41,20,34]]]],
   gabel:['gabel','Hinter der Tür wird es eng. Über mir rumpelt ein Auto. Wo rauscht das Wasser?',[
     ['Links','links',[17,48,31,47]],['Rechts','rechts',[72,49,50,37]]]],
   links:['gabel','Plitsch. Dann ist es still. Erst nach einer Weile fällt der nächste Tropfen.',[['Zurück','gabel'],['Hineingehen','keller']]],
@@ -186,11 +183,6 @@ function adventure(){
   $('buch').hidden=false;
   $('hilfe').hidden=!tips[step];
   add(panel,'div',step==='ende'?'Ende':title).className='kapitel';
-  if(step==='zeichen'){
-    const doors=add($('ziele'),'div','');
-    doors.className='tueren';
-    doors.innerHTML=horses+seal+cross;
-  }
   if(step==='spur'||step==='ende'){
     const stamp=add($('ziele'),'div','');
     stamp.className='stempel';
