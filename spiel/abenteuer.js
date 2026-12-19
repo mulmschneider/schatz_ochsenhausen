@@ -15,6 +15,7 @@ const cross=medallion('Kreuz','<path fill="currentColor" d="M43 18h14v19h19v13H5
 const ort = {
   hof:['Klosterhof','Herbstlaub vor der gelb-weißen Klosterkirche'],
   hofgang:['Der Seitenhof','Vor der gelben Kirchenfassade führen zwei Treppen hinauf. Links hängt ein kleines Schild.'],
+  karte:['Der Krummbach','Spielskizze mit Kirchengrundriss. Der blaue Bach führt rechts am Weiher vorbei, um den Chor und nach links zum Rad. Fass und Ähre liegen oben links.'],
   museum:['Klostermuseum','Ochsenbild links, drei Medaillons in der Mitte, Kartentisch rechts'],
   tuer:['Kellerzugang','Eine Tür mit einem geschnitzten Rad führt zu einer Treppe'],
   gang:['Gewölbegang','Ein heller Gang mit Kreuzrippen, links eine Seitentür, rechts Fenster und geradeaus eine Holztür.'],
@@ -28,7 +29,7 @@ const ort = {
 };
 const tips = {
   zeichen:['Vergleiche die Türen mit der Zeichnung im Notizbuch.','Wähle die mittlere Tür mit Kirche und Ochse.'],
-  karte:['Folge der gewellten Linie auf dem Plan.','Tippe auf das Rad. Hier verläuft der Krummbach direkt am Keller.'],
+  karte:['Folge dem blauen Bach vom Weiher aus. Welches Zeichen liegt direkt am Wasser?','Tippe unten links auf das Rad am Krummbach.'],
   gabel:['Was hat der Maurer die ganze Zeit gehört?','Wähle rechts und gehe hinein. Dort rauscht das Wasser ohne Pause.'],
   wand:['Worauf achtet ein Maurer? Vergleiche die Fugen am Rand der ausgebesserten Stellen.','Klopfe am rechten Bogen. Dort sind die Fugen versetzt.']
 };
@@ -44,9 +45,9 @@ const scenes = {
   tafel:['museum','1624 kamen die Reliquien von Innozenz, Maximus und Emerentiana nach Ochsenhausen. Im Dreißigjährigen Krieg wurden sie in unterirdischen Gewölben versteckt.',[['Weiter','erhalten']]],
   erhalten:['museum','Alle drei sind erhalten. Wo genau sie damals lagen, ist unbekannt.',[['Weiter','spur']]],
   spur:['museum','Auf dem Bibliotheksstempel in der Vitrine sehe ich Kirche und Ochs. Genau wie in seiner Skizze! Jetzt zum Plan.',[['Kartentisch','karte',[81,56,35,27,'Plan']],['Zur Ausstellung','museum']]],
-  karte:['museum','An welchem Keller hätte der Maurer fließendes Wasser hören können?',[
-    ['Fass',abseits],['Rad','team'],['Ähre',abseits]]],
-  team:['museum','Hier würde ich anfangen. Ich zeige die Skizze dem Museumsteam. Gemeinsam dürfen wir hinunter.',[['Zum Keller','tuer']]],
+  karte:['karte','An welchem Keller hätte der Maurer fließendes Wasser hören können?',[
+    ['Fass',abseits,[15,29,19,12]],['Ähre',abseits,[38,29,19,12]],['Rad','team',[10,70,19,12]]]],
+  team:['museum','Das Rad! Der Krummbach trieb früher die Klostermühle an. Ich zeige die Skizze dem Museumsteam. Gemeinsam dürfen wir hinunter.',[['Zum Keller','tuer']]],
   tuer:['tuer','Die schwere Tür steht offen. Von drinnen klingt leise Musik.',[
     ['Rad',()=>detail('Das Rad','Das Zeichen aus seinem Heft!'),[28,40,33,26]],['Treppe','stufen',[58,68,73,21]]]],
   stufen:['tuer','Hinter der Treppe geht es um die Ecke. Für die dunklen Gänge habe ich eine Lampe dabei.',[['Taschenlampe einschalten','gang']]],
@@ -136,6 +137,7 @@ function historyPanel(){
   for(const [label,text,url] of [
     ['Belegte Geschichte','Die drei 1624 eingetroffenen Reliquien wurden im Dreißigjährigen Krieg unterirdisch verborgen. Sie sind erhalten. Der genaue Ort ist unbekannt.','https://www.drs.de/aktuelles/heilige-leiber-seit-400-jahren-in-ochsenhausen/'],
     ['Der Krummbach','Seit dem 15. Jahrhundert versorgte der künstlich angelegte Bach das Kloster mit Wasser.','https://lgrbwissen.lgrb-bw.de/geotourismus/lehrpfade/wasser-quellen-moorlehrpfade/wasserbauhistorischer-wanderweg-krummbach-bei-ochsenhausen'],
+    ['Zum Klosterplan','Der Bachlauf ist vereinfacht nach Lutz Dietrich Herbst, „Der Krummbach von Ochsenhausen“, S. 18. Das Wasser trieb die Klostermühle an. Die drei Kellerzeichen und ihre Standorte sind erfunden.'],
     ['Gründungssage','Laut Sage fand ein Bauer mit seinem Ochsen eine vergrabene Truhe.','https://www.kloster-ochsenhausen.de/wissenswert-amuesant/anekdote/'],
     ['Familienerzählung','Der Maurer, die Augenbinde und das Wassergeräusch sind mündlich überliefert. Der Krummbach ist eine Vermutung.'],
     ['Kellerführung','Ein Schulbericht in der Schwäbischen vom 6. Juni 2019 beschreibt den Hall und ein Wappen mit drei Pferden. Grablege und Fluchtgang werden bei der Führung erwähnt. Bildvorlage für den Gang nach einem Foto von Jana Gropper.'],
@@ -183,17 +185,7 @@ function adventure(){
   if(image==='wand') $('effekt').style.setProperty('--licht',step==='wand'?'50%':'83%');
   $('buch').hidden=false;
   $('hilfe').hidden=!tips[step];
-  add(panel,'div',step==='ende'?'Ende':step==='karte'?'Der Krummbach':title).className='kapitel';
-  if(step==='karte'){
-    const map=add($('ziele'),'div','');
-    map.className='karte';
-    map.innerHTML='<small>Wasserversorgung seit dem 15. Jahrhundert</small>'+plan;
-    const drawing=map.querySelector('svg');
-    drawing.setAttribute('aria-label','Der Krummbach fließt direkt unter dem mittleren Gewölbe. Links Fass, Mitte Rad, rechts Ähre.');
-    drawing.insertAdjacentHTML('beforeend','<path stroke="#297590" stroke-width="5" d="M75 186 Q100 189 117 155T170 143T225 185"/>');
-    drawing.setAttribute('viewBox','0 0 300 192');
-    add(map,'small','〰 Krummbach · Spielskizze');
-  }
+  add(panel,'div',step==='ende'?'Ende':title).className='kapitel';
   if(step==='zeichen'){
     const doors=add($('ziele'),'div','');
     doors.className='tueren';
@@ -205,15 +197,14 @@ function adventure(){
     stamp.innerHTML=seal;
   }
   add(panel,'p',message).id='bericht';
-  if(step==='karte'||actions.some(([, ,rect])=>rect)){
+  if(actions.some(([, ,rect])=>rect)){
     add(panel,'small','Das Auge oben rechts zeigt dir, wo du tippen kannst.').className='suchhilfe';
   }
   const row=add(panel,'div','');
   row.className='aktionen';
-  actions.forEach(([label,next,rect],index)=>{
+  actions.forEach(([label,next,rect])=>{
     const act=typeof next==='function'?next:()=>go(next==='direkt'?(seen.has('spur')?'karte':'tafel'):next);
-    if(step==='karte') target(label,23+27*index,44,25,17,act);
-    else if(rect) target(rect[4]||label,...rect.slice(0,4),act);
+    if(rect) target(rect[4]||label,...rect.slice(0,4),act);
     else button(row,label,act,actions.length===1);
   });
 }

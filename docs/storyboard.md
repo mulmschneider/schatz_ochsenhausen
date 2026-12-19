@@ -75,14 +75,14 @@ Eintrag im Heft „Die drei Reliquien sind erhalten. Die Geschichte vom Maurer b
 
 ### Rätsel 1 · Wo anfangen?
 
-Auf dem Tisch liegt ein vereinfachtes Schaubild mit der Beschriftung „Krummbach · Wasser für das Kloster seit dem 15. Jahrhundert“ (Q15, Q16). Die Heftskizze liegt passgenau darüber. Die gewellte Linie führt am mittleren Keller mit dem Rad entlang. Fass links und Ähre rechts liegen deutlich abseits. Keine realen Wege.
+Auf dem Kartentisch liegt eine Spielskizze mit Kirchengrundriss. Der blaue Krummbach führt rechts am Weiher vorbei um den Chor nach links zum Rad. Fass und Ähre liegen oben links. Der Bachlauf orientiert sich an Lutz Dietrich Herbst, „Der Krummbach von Ochsenhausen“, S. 18. Die Kellerzeichen und ihre Standorte sind erfunden.
 
 > „An welchem Keller hätte der Maurer fließendes Wasser hören können?“
 
 - **Fass** oder **Ähre** → „Von hier ist es ein gutes Stück bis zum Wasser.“ Erneute Wahl.
-- Hinweis „Folge der gewellten Linie auf dem Plan.“
-- Lösung „Tippe auf das Rad. Hier verläuft der Krummbach direkt am Keller.“
-- **Rad** → „Hier würde ich anfangen. Ich zeige die Skizze dem Museumsteam.“
+- Hinweis „Folge dem blauen Bach vom Weiher aus. Welches Zeichen liegt direkt am Wasser?“
+- Lösung „Tippe unten links auf das Rad am Krummbach.“
+- **Rad** → „Das Rad! Der Krummbach trieb früher die Klostermühle an. Ich zeige die Skizze dem Museumsteam.“
 
 **Mit dem Museumsteam hinuntergehen** führt zu 4. Das Team begleitet die Erkundung außerhalb des Bildes.
 

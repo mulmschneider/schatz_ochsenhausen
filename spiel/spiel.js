@@ -233,8 +233,8 @@ function fit(){
   if(step==='start') main.style.removeProperty('--width');
   else {
     const available=(main.clientWidth);
-    const height=window.innerHeight-panel.offsetHeight-8;
-    main.style.setProperty('--width',Math.min(available,Math.max(260,height/(16/9-.36)))+'px');
+    const height=window.innerHeight-panel.offsetHeight-8-document.querySelector('#bild').offsetTop;
+    main.style.setProperty('--width',Math.min(available,Math.max(step==='karte'?232:260,height/(16/9-.36)))+'px');
   }
 }
 new ResizeObserver(fit).observe(panel);

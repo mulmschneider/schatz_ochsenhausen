@@ -56,9 +56,6 @@ header{gap:7px;justify-content:flex-end}
 .aktionen{display:flex;flex-wrap:wrap;gap:6px}
 #text .aktionen button{margin:0;width:auto;flex:1 1 auto;padding:5px 9px;font-size:.94em}
 #text #bericht{text-align:center}
-.karte{position:absolute;top:23%;left:2%;width:96%;height:43%;background:#fff3d4;box-shadow:0 6px 20px #23190999;display:grid;grid-template-rows:17% 69% 14%;place-items:center;text-align:center;border:4px double #a77a4e}
-.karte svg{height:100%;margin:0}
-.karte small{font-size:clamp(12px,3.8cqw,20px)}
 #effekt.wand,#effekt.gang,#effekt.truhe,#effekt.museum,#effekt.keller{position:absolute;inset:0;pointer-events:none}
 .wand{background:radial-gradient(circle at var(--licht) 48%,transparent 14%,#27160894 76%)}
 .gang,.truhe{background:radial-gradient(ellipse at 55% 52%,transparent 12%,#20150b99 83%)}
@@ -89,3 +86,5 @@ dialog a{color:var(--wald);font-weight:bold}
   #inhalt .siegel{width:60px}
   #inhalt:has(.plan){font-size:calc(1rem * var(--schrift))}
 }
+#bild:has(.karte){margin-top:60px;overflow:visible}
+#bild:has(.karte) header{top:-54px;inset-inline:4px}
