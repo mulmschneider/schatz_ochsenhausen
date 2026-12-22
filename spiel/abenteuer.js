@@ -13,7 +13,7 @@ const ort = {
   hof:['Klosterhof','Herbstlaub vor der gelb-weißen Klosterkirche'],
   hofgang:['Der Seitenhof','Vor der gelben Kirchenfassade führen zwei Treppen hinauf. Links hängt ein kleines Schild.'],
   karte:['Der Krummbach','Spielskizze mit Kirchengrundriss. Der blaue Bach führt rechts am Weiher vorbei, um den Chor und nach links zum Rad. Fass und Ähre liegen oben links.'],
-  museum:['Klostermuseum','Ochsenbild links, drei Medaillons in der Mitte, Kartentisch rechts'],
+  museum:['Klostermuseum','Ochsenbild links, drei Medaillons in der Mitte, Kartentisch rechts. Durchs Fenster sieht man die weiß-gelbe Fassade gegenüber.'],
   tuer:['Kellerzugang','Links ist ein Mühlrad in die offene Holztür geschnitzt. Steinstufen führen hinunter ins Gewölbe.'],
   gang:['Gewölbegang','Ein heller Gang mit Kreuzrippen, links eine Seitentür, rechts Fenster und geradeaus eine Holztür.'],
   zeichen:['Die drei Türen','Links sind drei Pferdeköpfe ins Holz geschnitzt, geradeaus eine Kirche mit Ochse. Rechts führen Stufen zur Tür mit Eisenkreuz.'],
@@ -176,7 +176,8 @@ function sceneSound(){
 function adventure(){
   const [image,message,actions]=scenes[step];
   const [title,alt]=ort[image];
-  $('szene').src=image+'.webp'+(image==='zeichen'?'?v=7212e818':'');
+  const version={zeichen:'7212e818',museum:'dfaac843'}[image];
+  $('szene').src=image+'.webp'+(version?'?v='+version:'');
   $('szene').alt=alt;
   $('effekt').className=image;
   if(image==='wand') $('effekt').style.setProperty('--licht',step==='wand'?'50%':'83%');
